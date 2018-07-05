@@ -8,4 +8,5 @@ The objective of this program are
 - Image compare to ensure we are indeed at the right webpage/ game menu / etc.
 - Remap our mouse/keyboard shortcuts
 
-* [More advance programming concepts]([More advance programming concepts])
+Shortcut to useful stuff
+* [More advance programming concepts](https://github.com/zzihaoo/Macrosified/wiki/More-advance-programming-concepts)
