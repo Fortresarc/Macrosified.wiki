@@ -1,1 +1,1 @@
-# Functors
+* Functors
