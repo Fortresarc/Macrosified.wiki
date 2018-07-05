@@ -7,3 +7,5 @@ The objective of this program are
 - Replay macros
 - Image compare to ensure we are indeed at the right webpage/ game menu / etc.
 - Remap our mouse/keyboard shortcuts
+
+* [More advance programming concepts]([More advance programming concepts])
